@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "TabGrabber",
+  "version": "1.0.0",
+  "description": "When you open a URL that's already in another tab, jumps to that tab instead of duplicating it.",
+  "permissions": ["tabs", "windows"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "TabGrabber"
+  }
+}
